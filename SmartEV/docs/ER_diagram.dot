@@ -1,0 +1,7 @@
+digraph ER {
+ graph [rankdir=LR, bgcolor="white", label="Smart EV Charging Network | Relational model (3NF)", labelloc=t, fontsize=20, pad=.3];
+ node [shape=record,style=filled,fillcolor="#e5f3f7",color="#23566b",fontname="Arial"];
+ edge [fontname="Arial",fontsize=10,color="#23566b"];
+ Station [label="{Station|PK id|name, city}"]; ConnectorType [label="{ConnectorType|PK id|name}"]; Charger [label="{Charger|PK id|FK station_id|FK connector_id|power_kw, tariff, status}"]; Driver [label="{Driver|PK id|name, email, wallet}"]; Vehicle [label="{Vehicle|PK id|FK driver_id|plate}"]; VehicleConnector [label="{VehicleConnector|PK/FK vehicle_id|PK/FK connector_id}"]; Reservation [label="{Reservation|PK id|FK vehicle_id|FK charger_id|start_at, end_at, status}"]; ChargingSession [label="{ChargingSession|PK id|FK/UQ reservation_id|started_at, ended_at, energy, tariff}"]; Invoice [label="{Invoice|PK id|FK/UQ session_id|amount, issued_at}"];
+ Station -> Charger [label="1 : many"]; ConnectorType -> Charger [label="1 : many"]; Driver -> Vehicle [label="1 : many"]; Vehicle -> VehicleConnector [label="1 : many"]; ConnectorType -> VehicleConnector [label="1 : many"]; Vehicle -> Reservation [label="1 : many"]; Charger -> Reservation [label="1 : many"]; Reservation -> ChargingSession [label="1 : 0..1"]; ChargingSession -> Invoice [label="1 : 0..1"];
+}

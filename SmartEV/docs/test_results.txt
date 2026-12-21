@@ -1,0 +1,29 @@
+test_energy (test_database.DatabaseReports.test_energy) ... skipped 'Set EV_DB_TEST=1 after fresh schema and seed setup'
+test_revenue (test_database.DatabaseReports.test_revenue) ... skipped 'Set EV_DB_TEST=1 after fresh schema and seed setup'
+test_utilisation (test_database.DatabaseReports.test_utilisation) ... skipped 'Set EV_DB_TEST=1 after fresh schema and seed setup'
+test_available (test_rules.RulesTests.test_available) ... ok
+test_cancel (test_rules.RulesTests.test_cancel) ... ok
+test_commit (test_rules.RulesTests.test_commit) ... ok
+test_compatible (test_rules.RulesTests.test_compatible) ... ok
+test_complete (test_rules.RulesTests.test_complete) ... ok
+test_confirm (test_rules.RulesTests.test_confirm) ... ok
+test_empty (test_rules.RulesTests.test_empty) ... ok
+test_entity_properties (test_rules.RulesTests.test_entity_properties) ... ok
+test_incompatible (test_rules.RulesTests.test_incompatible) ... ok
+test_invalid_date (test_rules.RulesTests.test_invalid_date) ... ok
+test_invalid_transition (test_rules.RulesTests.test_invalid_transition) ... ok
+test_invoice_rounding (test_rules.RulesTests.test_invoice_rounding) ... ok
+test_maintenance (test_rules.RulesTests.test_maintenance) ... ok
+test_missing (test_rules.RulesTests.test_missing) ... ok
+test_negative (test_rules.RulesTests.test_negative) ... ok
+test_nonfinite (test_rules.RulesTests.test_nonfinite) ... ok
+test_nonoverlap (test_rules.RulesTests.test_nonoverlap) ... ok
+test_overlap (test_rules.RulesTests.test_overlap) ... ok
+test_rollback (test_rules.RulesTests.test_rollback) ... ok
+test_wallet_enough (test_rules.RulesTests.test_wallet_enough) ... ok
+test_wallet_low (test_rules.RulesTests.test_wallet_low) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.002s
+
+OK (skipped=3)
